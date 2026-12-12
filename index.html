@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Aromashine Mobile Wash">
+    <meta name="description" content="Aromashine Mobile Wash - Transparent middle-market mobile exterior and interior car detailing pricing, vehicle-size rates, and retail care accessories.">
+    <title>Aromashine Mobile Wash | Pricing & Service Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            black: '#000000',
+                            dark: '#070b12',
+                            card: '#0f172a',
+                            blue: '#00a8ff',
+                            cyan: '#38bdf8',
+                            silver: '#e2e8f0'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #05080f;
+            color: #f8fafc;
+        }
+        .hero-glow {
+            box-shadow: 0 0 80px -15px rgba(0, 168, 255, 0.25);
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+        }
+        .cyan-gradient-text {
+            background: linear-gradient(135deg, #ffffff 0%, #38bdf8 50%, #0284c7 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-shine {
+            background: linear-gradient(135deg, #0284c7 0%, #00a8ff 100%);
+            transition: all 0.25s ease;
+        }
+        .btn-shine:hover {
+            box-shadow: 0 0 24px rgba(0, 168, 255, 0.55);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-white">
+
+    <!-- Top Navigation -->
+    <nav class="sticky top-0 z-40 bg-black/90 backdrop-blur-md border-b border-sky-950/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#top" class="flex items-center space-x-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-sky-400 animate-pulse"></span>
+                <span class="font-display font-bold tracking-wider text-white text-sm sm:text-base">AROMASHINE <span class="text-sky-400 font-normal">MOBILE WASH</span></span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-300">
+                <a href="#services" class="hover:text-sky-400 transition">Wash Packages</a>
+                <a href="#pricing" class="hover:text-sky-400 transition">Pricing & Unit Economics</a>
+                <a href="#retail" class="hover:text-sky-400 transition">Retail Products</a>
+                <a href="#estimator" class="hover:text-sky-400 transition">Quote Estimator</a>
+            </div>
+            <a href="#estimator" class="btn-shine text-white text-xs sm:text-sm font-semibold px-4 py-2 rounded-full">
+                Build Estimate
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section featuring imagen.jpg prominently at the top -->
+    <header id="top" class="relative bg-black pt-6 pb-16 sm:pt-10 sm:pb-24 overflow-hidden border-b border-sky-900/40">
+        <!-- Ambient Radial Glow -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,_rgba(0,168,255,0.14)_0%,_rgba(0,0,0,1)_70%)] pointer-events-none"></div>
+        
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
+            <!-- Main Uploaded Logo Banner (imagen.jpg) -->
+            <div class="w-full max-w-3xl mx-auto mb-6 sm:mb-8 rounded-2xl overflow-hidden bg-black hero-glow border border-sky-500/20">
+                <img 
+                    src="imagen.jpg" 
+                    alt="Aromashine Mobile Wash Official Logo" 
+                    class="w-full h-auto object-contain mx-auto block"
+                    onerror="this.style.display='none'; document.getElementById('logo-fallback-banner').classList.remove('hidden');"
+                >
+                <div id="logo-fallback-banner" class="hidden py-16 px-6 text-center bg-black">
+                    <p class="font-display text-4xl sm:text-6xl font-extrabold tracking-tight text-white">Aromashine</p>
+                    <p class="font-display text-sm sm:text-lg tracking-[0.35em] text-sky-400 uppercase mt-2">Mobile Wash</p>
+                </div>
+            </div>
+
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-950/70 border border-sky-500/30 text-sky-300 text-xs sm:text-sm font-medium mb-4">
+                <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                Transparent Middle-Market Mobile Detailing
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-3xl leading-tight">
+                Showroom Shine Delivered Directly to Your Driveway
+            </h1>
+            <p class="mt-4 text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                Clearly defined exterior, interior, and bundled mobile wash packages with upfront vehicle-size pricing and optional professional care accessories.
+            </p>
+
+            <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+                <a href="#services" class="btn-shine px-7 py-3.5 rounded-xl font-semibold text-white text-sm sm:text-base shadow-lg">
+                    View Packages & Pricing
+                </a>
+                <a href="#pricing" class="px-7 py-3.5 rounded-xl font-semibold text-sky-300 bg-slate-900/90 hover:bg-slate-800 border border-sky-500/30 text-sm sm:text-base transition">
+                    Full Pricing Breakdown
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-20">
+
+        <!-- Section 1: 8. Pricing Strategy & Philosophy -->
+        <section id="strategy" class="glass-panel rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-sky-500/10 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                <div class="space-y-4 max-w-4xl">
+                    <div class="inline-flex items-center gap-2 text-sky-400 font-semibold text-sm uppercase tracking-wider">
+                        <span class="px-2.5 py-0.5 rounded bg-sky-500/20 border border-sky-400/30">Section 8</span>
+                        <span>Pricing Strategy & Philosophy</span>
+                    </div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">
+                        Fair Middle-Market Pricing for a Clearly Defined Service
+                    </h2>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                        We will charge a fair middle-market price for a basic, clearly defined service. Local listings show basic single-side service from around <strong class="text-white">$40</strong>, while more complete mobile packages can be substantially higher. We will price slightly above a <strong class="text-white">$40</strong> entry offer for an exterior wash and price the combined package below the sum of the two individual services. The competitor packages do not all include the same tasks, so we will compare scope, vehicle size, and travel before changing our prices.
+                    </p>
+                </div>
+
+                <!-- Key Highlights Pill Box -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3 shrink-0 lg:w-72">
+                    <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Market Baseline</p>
+                        <p class="text-lg font-bold text-white mt-0.5">~$40 Single-Side</p>
+                        <p class="text-xs text-sky-400 mt-1">Entry-level local benchmark</p>
+                    </div>
+                    <div class="bg-slate-950/80 border border-slate-800 rounded-2xl p-4">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Bundle Advantage</p>
+                        <p class="text-lg font-bold text-emerald-400 mt-0.5">Save $10 Instantly</p>
+                        <p class="text-xs text-slate-400 mt-1">Combined vs. individual washes</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Interactive Service Packages (Sedan vs Small SUV) -->
+        <section id="services" class="space-y-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                    <span class="text-sky-400 font-semibold text-sm uppercase tracking-wider">Mobile Wash Menu</span>
+                    <h2 class="font-display text-3xl sm:text-4xl font-bold text-white mt-1">Select Your Vehicle Size</h2>
+                    <p class="text-slate-400 mt-2 max-w-2xl">
+                        Switch between <strong class="text-slate-200">Sedan</strong> and <strong class="text-slate-200">Small SUV</strong> to inspect exact package rates and bundle savings.
+                    </p>
+                </div>
+
+                <!-- Vehicle Size Switcher -->
+                <div class="inline-flex p-1.5 rounded-2xl bg-slate-900 border border-sky-500/30 self-start">
+                    <button id="btn-sedan" onclick="setVehicleSize('sedan')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition bg-sky-500 text-white shadow-md">
+                        Sedan
+                    </button>
+                    <button id="btn-suv" onclick="setVehicleSize('suv')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition text-slate-300 hover:text-white">
+                        Small SUV
+                    </button>
+                    <button id="btn-large" onclick="setVehicleSize('large')" class="px-5 py-2.5 rounded-xl text-sm font-bold transition text-slate-300 hover:text-white">
+                        Larger Vehicle
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package Cards Grid -->
+            <div id="package-cards-container" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Product A: Exterior -->
+                <div class="glass-panel rounded-3xl p-7 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-300 border border-sky-400/25">Product A</span>
+                            <span class="text-xs text-slate-400" id="badge-ext">Sedan Rate</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mt-4">Exterior Wash</h3>
+                        <p class="text-slate-400 text-sm mt-2">
+                            Complete hand wash, foam treatment, rinse, and spotless dry priced just above the $40 market entry offer.
+                        </p>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span id="price-ext" class="text-4xl font-extrabold text-white">$45</span>
+                            <span class="text-sm text-slate-400">/ service</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-5 border-t border-slate-800 space-y-3">
+                        <div class="flex justify-between text-xs text-slate-400">
+                            <span>Direct cost per sale (sedan ref):</span>
+                            <span class="text-slate-200 font-medium">$7</span>
+                        </div>
+                        <button onclick="selectEstimatorService('exterior')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-sky-600 text-white font-semibold text-sm transition">
+                            Add Exterior to Estimate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product B: Interior -->
+                <div class="glass-panel rounded-3xl p-7 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/15 text-sky-300 border border-sky-400/25">Product B</span>
+                            <span class="text-xs text-slate-400" id="badge-int">Sedan Rate</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mt-4">Interior Detail</h3>
+                        <p class="text-slate-400 text-sm mt-2">
+                            Thorough cabin vacuuming, surface wipe-down, interior glass cleaning, and fresh scent finish.
+                        </p>
+                        <div class="mt-6 flex items-baseline gap-2">
+                            <span id="price-int" class="text-4xl font-extrabold text-white">$50</span>
+                            <span class="text-sm text-slate-400">/ service</span>
+                        </div>
+                    </div>
+                    <div class="mt-8 pt-5 border-t border-slate-800 space-y-3">
+                        <div class="flex justify-between text-xs text-slate-400">
+                            <span>Direct cost per sale (sedan ref):</span>
+                            <span class="text-slate-200 font-medium">$8</span>
+                        </div>
+                        <button onclick="selectEstimatorService('interior')" class="w-full py-3 rounded-xl bg-slate-800 hover:bg-sky-600 text-white font-semibold text-sm transition">
+                            Add Interior to Estimate
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Combined Package (Best Value) -->
+                <div class="relative rounded-3xl p-7 flex flex-col justify-between bg-gradient-to-b from-sky-950/80 to-slate-900 border-2 border-sky-400 shadow-xl shadow-sky-950/50">
+                    <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-sky-400 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow">
+                        Save $10 Bundle
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sky-400/20 text-sky-300 border border-sky-400/40">Full Package</span>
+                            <span class="text-xs text-sky-300 font-medium" id="badge-comb">Sedan Rate</span>
+                        </div>
+                        <h3 class="font-display text-2xl font-bold text-white mt-4">Combined Package</h3>
+                        <p class="text-slate-300 text-sm mt-2">
+                            Complete Exterior + Interior care priced below the sum of the two individual services.
+                        </p>
+                        <div class="mt-6 flex items-baseline gap-3">
+                            <span id="price-comb" class="text-4xl font-extrabold text-white">$85</span>
+                            <span id="price-comb-compare" class="text-sm text-slate-400 line-through">$95</span>
+                        </div>
+                        <p id="savings-caption" class="text-xs text-emerald-400 font-medium mt-1">
+                            Saves $10 versus $45 + $50
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-5 border-t border-sky-500/25 space-y-3">
+                        <div class="flex justify-between text-xs text-slate-300">
+                            <span>Direct cost per sale (sedan ref):</span>
+                            <span class="text-white font-semibold">$15</span>
+                        </div>
+                        <button onclick="selectEstimatorService('combined')" class="w-full py-3 rounded-xl btn-shine text-white font-bold text-sm">
+                            Select Combined Package
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle-Size Pricing Notice Banner (Exact text from document) -->
+            <div class="rounded-2xl bg-sky-950/40 border border-sky-500/35 p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <div class="p-3 rounded-xl bg-sky-500/20 text-sky-400 shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                    <strong class="text-sky-400 font-bold">Vehicle-size pricing:</strong> For a small SUV, proposed prices are <strong class="text-white">$50 exterior</strong>, <strong class="text-white">$55 interior</strong>, and <strong class="text-white">$95 for the combined package</strong>. Larger vehicles or unusually dirty interiors receive a clear quote before booking. The <strong class="text-emerald-400">$85 sedan package saves $10</strong> versus $45 + $50; the <strong class="text-emerald-400">$95 SUV package saves $10</strong> versus $50 + $55.
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Complete Service Pricing & Unit Economics Table (Exact Table 1 from image 2) -->
+        <section id="pricing" class="space-y-6">
+            <div>
+                <span class="text-sky-400 font-semibold text-sm uppercase tracking-wider">Financial & Service Schedule</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Core Service Pricing & 10-Sale Revenue Breakdown</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-1">
+                    Complete breakdown of unit costs, sedan selling prices, net amount remaining per sale, and 10-sale revenue projections.
+                </p>
+            </div>
+
+            <div class="glass-panel rounded-3xl overflow-hidden shadow-xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900/95 border-b border-sky-500/30 text-sky-300 text-xs sm:text-sm uppercase tracking-wider">
+                                <th class="py-4 px-6 font-bold">Pricing Item</th>
+                                <th class="py-4 px-6 font-bold">Product A: Exterior</th>
+                                <th class="py-4 px-6 font-bold">Product B: Interior</th>
+                                <th class="py-4 px-6 font-bold bg-sky-950/50 text-white">Combined Package</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/80 text-sm sm:text-base">
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-slate-200">Cost per sale</td>
+                                <td class="py-4 px-6 text-slate-300">$7</td>
+                                <td class="py-4 px-6 text-slate-300">$8</td>
+                                <td class="py-4 px-6 font-medium text-slate-200 bg-sky-950/20">$15</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-slate-200">Selling price (sedan)</td>
+                                <td class="py-4 px-6 font-bold text-white">$45</td>
+                                <td class="py-4 px-6 font-bold text-white">$50</td>
+                                <td class="py-4 px-6 font-extrabold text-sky-400 bg-sky-950/20">$85</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-slate-200">Amount remaining</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$38</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$42</td>
+                                <td class="py-4 px-6 font-bold text-emerald-400 bg-sky-950/20">$70</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition bg-slate-900/40">
+                                <td class="py-4 px-6 font-bold text-white">Revenue from 10 sales</td>
+                                <td class="py-4 px-6 font-bold text-sky-300">$450</td>
+                                <td class="py-4 px-6 font-bold text-sky-300">$500</td>
+                                <td class="py-4 px-6 font-extrabold text-white bg-sky-950/30">$850</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Optional Retail Products and Prices (Exact Table 2 + Cards from image 2) -->
+        <section id="retail" class="space-y-8">
+            <div>
+                <span class="text-sky-400 font-semibold text-sm uppercase tracking-wider">Add-On Accessories</span>
+                <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Optional Retail Products and Prices</h2>
+                <p class="text-slate-400 text-sm sm:text-base mt-1">
+                    Enhance your mobile wash with professional-grade car care essentials available on-site.
+                </p>
+            </div>
+
+            <!-- Visual Product Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Item 1 -->
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"></path></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-white text-lg">Hanging air freshener</h3>
+                        <p class="text-2xl font-extrabold text-sky-400 mt-2">$5.99</p>
+                        <div class="mt-3 pt-3 border-t border-slate-800 text-xs space-y-1 text-slate-400">
+                            <div class="flex justify-between"><span>Est. unit cost:</span><span class="text-slate-200">$3.50</span></div>
+                            <div class="flex justify-between"><span>Gross remaining:</span><span class="text-emerald-400 font-medium">$2.49</span></div>
+                        </div>
+                    </div>
+                    <button onclick="addRetailToEstimator('Hanging air freshener', 5.99)" class="mt-5 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white text-xs font-semibold transition">
+                        + Add to Estimate
+                    </button>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-white text-lg">5-pack microfiber towels</h3>
+                        <p class="text-2xl font-extrabold text-sky-400 mt-2">$6.99</p>
+                        <div class="mt-3 pt-3 border-t border-slate-800 text-xs space-y-1 text-slate-400">
+                            <div class="flex justify-between"><span>Est. unit cost:</span><span class="text-slate-200">$1.85 incl. bag/label</span></div>
+                            <div class="flex justify-between"><span>Gross remaining:</span><span class="text-emerald-400 font-medium">$5.14</span></div>
+                        </div>
+                    </div>
+                    <button onclick="addRetailToEstimator('5-pack microfiber towels', 6.99)" class="mt-5 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white text-xs font-semibold transition">
+                        + Add to Estimate
+                    </button>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-white text-lg">Glass cleaner spray</h3>
+                        <p class="text-2xl font-extrabold text-sky-400 mt-2">$7.49</p>
+                        <div class="mt-3 pt-3 border-t border-slate-800 text-xs space-y-1 text-slate-400">
+                            <div class="flex justify-between"><span>Est. unit cost:</span><span class="text-slate-200">$4.19</span></div>
+                            <div class="flex justify-between"><span>Gross remaining:</span><span class="text-emerald-400 font-medium">$3.30</span></div>
+                        </div>
+                    </div>
+                    <button onclick="addRetailToEstimator('Glass cleaner spray', 7.49)" class="mt-5 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white text-xs font-semibold transition">
+                        + Add to Estimate
+                    </button>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="glass-panel rounded-2xl p-5 flex flex-col justify-between hover:border-sky-400/50 transition">
+                    <div>
+                        <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-4">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"></path></svg>
+                        </div>
+                        <h3 class="font-display font-bold text-white text-lg">3-piece detailing brush set</h3>
+                        <p class="text-2xl font-extrabold text-sky-400 mt-2">$16.99</p>
+                        <div class="mt-3 pt-3 border-t border-slate-800 text-xs space-y-1 text-slate-400">
+                            <div class="flex justify-between"><span>Est. unit cost:</span><span class="text-slate-200">$11.99</span></div>
+                            <div class="flex justify-between"><span>Gross remaining:</span><span class="text-emerald-400 font-medium">$5.00</span></div>
+                        </div>
+                    </div>
+                    <button onclick="addRetailToEstimator('3-piece detailing brush set', 16.99)" class="mt-5 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-sky-600 text-white text-xs font-semibold transition">
+                        + Add to Estimate
+                    </button>
+                </div>
+            </div>
+
+            <!-- Complete Retail Table (Exact columns & figures from image 2) -->
+            <div class="glass-panel rounded-3xl overflow-hidden shadow-xl">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-900/95 border-b border-sky-500/30 text-sky-300 text-xs sm:text-sm uppercase tracking-wider">
+                                <th class="py-4 px-6 font-bold">Product</th>
+                                <th class="py-4 px-6 font-bold">Estimated unit cost</th>
+                                <th class="py-4 px-6 font-bold">Proposed retail price</th>
+                                <th class="py-4 px-6 font-bold">Gross amount remaining</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800/80 text-sm sm:text-base">
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-white">Hanging air freshener</td>
+                                <td class="py-4 px-6 text-slate-300">$3.50</td>
+                                <td class="py-4 px-6 font-bold text-sky-400">$5.99</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$2.49</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-white">5-pack microfiber towels</td>
+                                <td class="py-4 px-6 text-slate-300">$1.85 incl. bag/label</td>
+                                <td class="py-4 px-6 font-bold text-sky-400">$6.99</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$5.14</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-white">Glass cleaner spray</td>
+                                <td class="py-4 px-6 text-slate-300">$4.19</td>
+                                <td class="py-4 px-6 font-bold text-sky-400">$7.49</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$3.30</td>
+                            </tr>
+                            <tr class="hover:bg-slate-800/40 transition">
+                                <td class="py-4 px-6 font-semibold text-white">3-piece detailing brush set</td>
+                                <td class="py-4 px-6 text-slate-300">$11.99</td>
+                                <td class="py-4 px-6 font-bold text-sky-400">$16.99</td>
+                                <td class="py-4 px-6 font-semibold text-emerald-400">$5.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Interactive Quote & Package Estimator -->
+        <section id="estimator" class="glass-panel rounded-3xl p-6 sm:p-10 border border-sky-500/30 shadow-2xl">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Configuration Column -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div>
+                        <span class="text-sky-400 font-semibold text-xs uppercase tracking-wider">Instant Calculator</span>
+                        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Build Your Custom Wash Estimate</h2>
+                        <p class="text-slate-400 text-sm mt-1">Select your vehicle category, wash service, and optional retail add-ons.</p>
+                    </div>
+
+                    <!-- Step 1: Vehicle Size -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">1. Vehicle Size</label>
+                        <div class="grid grid-cols-3 gap-3">
+                            <button type="button" onclick="updateEstimatorVehicle('sedan')" id="est-veh-sedan" class="py-3 px-3 rounded-xl border border-sky-400 bg-sky-500/20 text-white font-semibold text-sm transition">
+                                Sedan
+                            </button>
+                            <button type="button" onclick="updateEstimatorVehicle('suv')" id="est-veh-suv" class="py-3 px-3 rounded-xl border border-slate-700 bg-slate-900 text-slate-300 font-semibold text-sm hover:border-sky-500/50 transition">
+                                Small SUV
+                            </button>
+                            <button type="button" onclick="updateEstimatorVehicle('large')" id="est-veh-large" class="py-3 px-3 rounded-xl border border-slate-700 bg-slate-900 text-slate-300 font-semibold text-sm hover:border-sky-500/50 transition">
+                                Larger Vehicle
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Wash Package -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">2. Service Package</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            <button type="button" onclick="updateEstimatorService('exterior')" id="est-srv-exterior" class="p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition hover:border-sky-500/50">
+                                <div class="text-xs text-slate-400">Product A</div>
+                                <div class="font-bold text-white text-sm mt-0.5">Exterior</div>
+                                <div id="est-srv-price-ext" class="text-sky-400 font-bold text-sm mt-1">$45</div>
+                            </button>
+                            <button type="button" onclick="updateEstimatorService('interior')" id="est-srv-interior" class="p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition hover:border-sky-500/50">
+                                <div class="text-xs text-slate-400">Product B</div>
+                                <div class="font-bold text-white text-sm mt-0.5">Interior</div>
+                                <div id="est-srv-price-int" class="text-sky-400 font-bold text-sm mt-1">$50</div>
+                            </button>
+                            <button type="button" onclick="updateEstimatorService('combined')" id="est-srv-combined" class="p-3.5 rounded-xl border border-sky-400 bg-sky-500/20 text-left transition">
+                                <div class="text-xs text-emerald-400 font-semibold">Save $10</div>
+                                <div class="font-bold text-white text-sm mt-0.5">Combined</div>
+                                <div id="est-srv-price-comb" class="text-sky-300 font-bold text-sm mt-1">$85</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Retail Add-ons -->
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">3. Optional Retail Products</label>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5" id="retail-checkbox-list">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Receipt Card -->
+                <div class="lg:col-span-5 bg-slate-950/90 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                            <span class="font-display font-bold text-white text-lg">Estimate Summary</span>
+                            <span id="summary-vehicle-badge" class="px-2.5 py-1 rounded-md bg-sky-500/20 text-sky-300 text-xs font-semibold">Sedan</span>
+                        </div>
+
+                        <div id="summary-items" class="py-4 space-y-3 text-sm">
+                            <!-- Dynamic Line Items -->
+                        </div>
+
+                        <div id="custom-quote-alert" class="hidden mt-3 p-3.5 rounded-xl bg-amber-500/10 border border-amber-400/30 text-amber-200 text-xs leading-relaxed">
+                            Larger vehicles or unusually dirty interiors receive a clear quote before booking. Request a custom quote below!
+                        </div>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800 space-y-4">
+                        <div id="bundle-savings-row" class="flex justify-between text-xs text-emerald-400 font-semibold">
+                            <span>Combined Bundle Savings</span>
+                            <span>-$10.00</span>
+                        </div>
+                        <div class="flex items-baseline justify-between">
+                            <span class="text-slate-300 font-medium">Estimated Total</span>
+                            <span id="summary-total" class="text-3xl font-extrabold text-white">$85.00</span>
+                        </div>
+
+                        <button onclick="openBookingModal()" class="w-full py-3.5 rounded-xl btn-shine text-white font-bold text-sm shadow-lg">
+                            Request Booking / Clear Quote
+                        </button>
+    <!-- Footer with exact document footer note and clean Aromashine links -->
+    <footer class="bg-black border-t border-slate-900 py-10 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <a href="#top" class="font-display font-bold text-white tracking-wide hover:text-sky-400 transition">AROMASHINE MOBILE WASH</a>
+                <p class="text-xs text-slate-400 mt-1">Fair middle-market mobile exterior & interior detailing.</p>
+                <div class="mt-3 flex flex-wrap items-center justify-center md:justify-start gap-4 text-xs text-sky-400">
+                    <a href="#services" class="hover:underline">Services</a>
+                    <a href="#pricing" class="hover:underline">Pricing</a>
+                    <a href="#retail" class="hover:underline">Retail</a>
+                    <a href="#estimator" class="hover:underline">Estimator</a>
+                    <a href="mailto:contact@aromashinemobilewash.com" class="hover:underline">contact@aromashinemobilewash.com</a>
+                </div>
+            </div>
+            <div class="px-4 py-2 rounded-lg bg-slate-900/90 border border-slate-800 text-xs text-slate-400 font-mono">
+                Planning draft - verify all requirements and prices before launch | Page 3
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Confirmation Modal (No alert() used) -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="bg-slate-900 border border-sky-500/40 rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl space-y-5">
+            <div class="flex items-center justify-between">
+                <h3 class="font-display text-xl font-bold text-white">Request Service Quote</h3>
+                <button onclick="closeBookingModal()" class="text-slate-400 hover:text-white p-1">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+            <p class="text-sm text-slate-300">
+                Enter your details below to confirm your selected wash package or receive a clear pre-booking quote for larger vehicles or unusually dirty interiors.
+            </p>
+            <form onsubmit="submitQuoteRequest(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Full Name</label>
+                    <input type="text" required placeholder="Alex Morgan" class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-sky-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Phone or Email</label>
+                    <input type="text" required placeholder="(555) 234-5678" class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-sky-400">
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">Vehicle Model & Condition Notes</label>
+                    <textarea rows="2" placeholder="e.g., 2022 Honda Accord / Standard condition" class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-white text-sm focus:outline-none focus:border-sky-400"></textarea>
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl btn-shine text-white font-bold text-sm">
+                    Submit Request
+                </button>
+            </form>
+            <div id="modal-feedback" class="hidden p-3 rounded-xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs text-center font-medium">
+                Thank you! Your Aromashine Mobile Wash request has been recorded. We will confirm your quote shortly.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Pricing data sourced strictly from the provided document
+        const pricingData = {
+            sedan: {
+                label: 'Sedan',
+                exterior: 45,
+                interior: 50,
+                combined: 85,
+                individualSum: 95,
+                savingsNote: 'Saves $10 versus $45 + $50'
+            },
+            suv: {
+                label: 'Small SUV',
+                exterior: 50,
+                interior: 55,
+                combined: 95,
+                individualSum: 105,
+                savingsNote: 'Saves $10 versus $50 + $55'
+            },
+            large: {
+                label: 'Larger Vehicle / Custom',
+                exterior: null,
+                interior: null,
+                combined: null,
+                individualSum: null,
+                savingsNote: 'Clear quote provided before booking'
+            }
+        };
+
+        const retailCatalog = [
+            { name: 'Hanging air freshener', price: 5.99 },
+            { name: '5-pack microfiber towels', price: 6.99 },
+            { name: 'Glass cleaner spray', price: 7.49 },
+            { name: '3-piece detailing brush set', price: 16.99 }
+        ];
+
+        let state = {
+            heroVehicle: 'sedan',
+            estVehicle: 'sedan',
+            estService: 'combined',
+            selectedRetail: new Set()
+        };
+
+        // Top Package Cards Toggle
+        function setVehicleSize(size) {
+            state.heroVehicle = size;
+            ['sedan', 'suv', 'large'].forEach(v => {
+                const btn = document.getElementById(`btn-${v}`);
+                if (v === size) {
+                    btn.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition bg-sky-500 text-white shadow-md';
+                } else {
+                    btn.className = 'px-5 py-2.5 rounded-xl text-sm font-bold transition text-slate-300 hover:text-white';
+                }
+            });
+
+            const data = pricingData[size];
+            document.getElementById('badge-ext').textContent = `${data.label} Rate`;
+            document.getElementById('badge-int').textContent = `${data.label} Rate`;
+            document.getElementById('badge-comb').textContent = `${data.label} Rate`;
+
+            if (size === 'large') {
+                document.getElementById('price-ext').textContent = 'Quote';
+                document.getElementById('price-int').textContent = 'Quote';
+                document.getElementById('price-comb').textContent = 'Quote';
+                document.getElementById('price-comb-compare').textContent = '';
+                document.getElementById('savings-caption').textContent = data.savingsNote;
+            } else {
+                document.getElementById('price-ext').textContent = `$${data.exterior}`;
+                document.getElementById('price-int').textContent = `$${data.interior}`;
+                document.getElementById('price-comb').textContent = `$${data.combined}`;
+                document.getElementById('price-comb-compare').textContent = `$${data.individualSum}`;
+                document.getElementById('savings-caption').textContent = data.savingsNote;
+            }
+
+            // Sync with estimator vehicle
+            updateEstimatorVehicle(size);
+        }
+
+        // Estimator Controls
+        function updateEstimatorVehicle(size) {
+            state.estVehicle = size;
+            ['sedan', 'suv', 'large'].forEach(v => {
+                const el = document.getElementById(`est-veh-${v}`);
+                if (v === size) {
+                    el.className = 'py-3 px-3 rounded-xl border border-sky-400 bg-sky-500/20 text-white font-semibold text-sm transition';
+                } else {
+                    el.className = 'py-3 px-3 rounded-xl border border-slate-700 bg-slate-900 text-slate-300 font-semibold text-sm hover:border-sky-500/50 transition';
+                }
+            });
+
+            const data = pricingData[size];
+            document.getElementById('est-srv-price-ext').textContent = data.exterior ? `$${data.exterior}` : 'Custom Quote';
+            document.getElementById('est-srv-price-int').textContent = data.interior ? `$${data.interior}` : 'Custom Quote';
+            document.getElementById('est-srv-price-comb').textContent = data.combined ? `$${data.combined}` : 'Custom Quote';
+
+            renderEstimatorSummary();
+        }
+
+        function updateEstimatorService(srv) {
+            state.estService = srv;
+            ['exterior', 'interior', 'combined'].forEach(s => {
+                const el = document.getElementById(`est-srv-${s}`);
+                if (s === srv) {
+                    el.className = 'p-3.5 rounded-xl border border-sky-400 bg-sky-500/20 text-left transition';
+                } else {
+                    el.className = 'p-3.5 rounded-xl border border-slate-700 bg-slate-900 text-left transition hover:border-sky-500/50';
+                }
+            });
+            renderEstimatorSummary();
+        }
+
+        function selectEstimatorService(srv) {
+            updateEstimatorService(srv);
+            document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function addRetailToEstimator(name) {
+            state.selectedRetail.add(name);
+            renderRetailCheckboxes();
+            renderEstimatorSummary();
+            document.getElementById('estimator').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function toggleRetailItem(name) {
+            if (state.selectedRetail.has(name)) {
+                state.selectedRetail.delete(name);
+            } else {
+                state.selectedRetail.add(name);
+            }
+            renderEstimatorSummary();
+        }
+
+        function renderRetailCheckboxes() {
+            const container = document.getElementById('retail-checkbox-list');
+            container.innerHTML = retailCatalog.map(item => {
+                const checked = state.selectedRetail.has(item.name);
+                return `
+                    <label class="flex items-center justify-between p-3 rounded-xl border ${checked ? 'border-sky-400 bg-sky-500/15' : 'border-slate-800 bg-slate-900/80'} cursor-pointer hover:border-sky-500/40 transition">
+                        <div class="flex items-center gap-2.5">
+                            <input type="checkbox" ${checked ? 'checked' : ''} onchange="toggleRetailItem('${item.name}')" class="w-4 h-4 rounded accent-sky-500">
+                            <span class="text-xs sm:text-sm text-slate-200 font-medium">${item.name}</span>
+                        </div>
+                        <span class="text-xs font-bold text-sky-400">$${item.price.toFixed(2)}</span>
+                    </label>
+                `;
+            }).join('');
+        }
+
+        function renderEstimatorSummary() {
+            const vData = pricingData[state.estVehicle];
+            document.getElementById('summary-vehicle-badge').textContent = vData.label;
+
+            const serviceNames = {
+                exterior: 'Product A: Exterior Wash',
+                interior: 'Product B: Interior Detail',
+                combined: 'Combined Package (Exterior + Interior)'
+            };
+
+            const servicePrice = vData[state.estService];
+            let itemsHtml = `
+                <div class="flex justify-between items-center text-slate-200">
+                    <span>${serviceNames[state.estService]}</span>
+                    <span class="font-bold text-white">${servicePrice !== null ? '$' + servicePrice.toFixed(2) : 'Quote Required'}</span>
+                </div>
+            `;
+
+            let retailTotal = 0;
+            retailCatalog.forEach(item => {
+                if (state.selectedRetail.has(item.name)) {
+                    retailTotal += item.price;
+                    itemsHtml += `
+                        <div class="flex justify-between items-center text-slate-400 text-xs">
+                            <span>+ ${item.name}</span>
+                            <span class="text-slate-200">$${item.price.toFixed(2)}</span>
+                        </div>
+                    `;
+                }
+            });
+
+            document.getElementById('summary-items').innerHTML = itemsHtml;
+
+            const savingsRow = document.getElementById('bundle-savings-row');
+            const customAlert = document.getElementById('custom-quote-alert');
+
+            if (state.estVehicle === 'large') {
+                savingsRow.classList.add('hidden');
+                customAlert.classList.remove('hidden');
+                document.getElementById('summary-total').textContent = retailTotal > 0 ? `Quote + $${retailTotal.toFixed(2)}` : 'Custom Quote';
+            } else {
+                customAlert.classList.add('hidden');
+                if (state.estService === 'combined') {
+                    savingsRow.classList.remove('hidden');
+                } else {
+                    savingsRow.classList.add('hidden');
+                }
+                const total = servicePrice + retailTotal;
+                document.getElementById('summary-total').textContent = `$${total.toFixed(2)}`;
+            }
+        }
+
+        function openBookingModal() {
+            document.getElementById('modal-feedback').classList.add('hidden');
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function submitQuoteRequest(e) {
+            e.preventDefault();
+            document.getElementById('modal-feedback').classList.remove('hidden');
+            setTimeout(() => {
+                closeBookingModal();
+            }, 2200);
+        }
+
+        // Initialize UI
+        document.addEventListener('DOMContentLoaded', () => {
+            renderRetailCheckboxes();
+            renderEstimatorSummary();
+        });
+    </script>
+</body>
+</html>
